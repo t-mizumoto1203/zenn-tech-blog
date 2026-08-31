@@ -7,10 +7,6 @@
     "new-article": "zx ./scripts/new-articls.mjs",
     "preview": "zenn preview"
   },
-  "repository": {
-    "type": "git",
-    "url": "git@github.com:sukedachi/tech-blog.git"
-  },
   "keywords": [],
   "author": "",
   "license": "ISC",
