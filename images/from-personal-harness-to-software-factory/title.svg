@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="576" viewBox="0 0 780 576">
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; fill: #1f2937; }
+    .t { font-size: 38px; font-weight: 700; }
+    .tag { font-size: 28px; font-weight: 600; text-anchor: middle; }
+    .lbl { font-size: 28px; font-weight: 700; text-anchor: middle; }
+  </style>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f6f7f"/></marker>
+    <marker id="as" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f6f7f"/></marker>
+  </defs>
+  <rect width="780" height="576" fill="#f7f4ee"/>
+  <text class="t" x="30" y="64">個人のエージェント環境（ハーネス）から</text>
+  <text class="t" x="30" y="116">組織的な開発体制</text>
+  <text class="t" x="12" y="168">（ソフトウェアファクトリー）へ</text>
+  <text class="t" x="30" y="220">移行する際に直面しそうな課題</text>
+
+  <g transform="translate(0,76)">
+
+  <!-- 個人：閉じた環境 -->
+  <rect x="20" y="170" width="320" height="306" rx="22" fill="#ffffff" stroke="#c2662d" stroke-width="4" stroke-dasharray="14 10"/>
+  <g stroke="#c2662d" stroke-width="3">
+    <line x1="164" y1="236" x2="232" y2="300"/>
+    <line x1="164" y1="316" x2="228" y2="322"/>
+    <line x1="164" y1="396" x2="232" y2="346"/>
+  </g>
+  <g fill="#fbe8d9" stroke="#c2662d" stroke-width="3">
+    <rect x="36" y="210" width="128" height="52" rx="26"/>
+    <rect x="36" y="290" width="128" height="52" rx="26"/>
+    <rect x="36" y="370" width="128" height="52" rx="26"/>
+  </g>
+  <text class="tag" x="100" y="246">見る</text>
+  <text class="tag" x="100" y="326">決める</text>
+  <text class="tag" x="100" y="406">確かめる</text>
+  <circle cx="270" cy="290" r="28" fill="#c2662d"/>
+  <path d="M222,372 Q222,326 270,326 Q318,326 318,372 Z" fill="#c2662d"/>
+  <text class="lbl" x="270" y="410">私</text>
+  <text class="lbl" x="180" y="458" style="fill:#c2662d">私の Mac</text>
+
+  <!-- 開く -->
+  <text class="lbl" x="390" y="276" style="fill:#1f6f7f">社内に</text>
+  <text class="lbl" x="390" y="310" style="fill:#1f6f7f">開く</text>
+  <line x1="348" y1="340" x2="424" y2="340" stroke="#1f6f7f" stroke-width="12" marker-end="url(#ah)"/>
+
+  <!-- 社内：役が分かれる -->
+  <rect x="440" y="170" width="320" height="306" rx="22" fill="#ffffff" stroke="#1f6f7f" stroke-width="4"/>
+  <g fill="#fbe8d9" stroke="#c2662d" stroke-width="3">
+    <rect x="450" y="210" width="128" height="52" rx="26"/>
+    <rect x="450" y="290" width="128" height="52" rx="26"/>
+    <rect x="450" y="370" width="128" height="52" rx="26"/>
+  </g>
+  <g stroke="#1f6f7f" stroke-width="4" marker-end="url(#as)">
+    <line x1="582" y1="236" x2="616" y2="236"/>
+    <line x1="582" y1="316" x2="616" y2="316"/>
+    <line x1="582" y1="396" x2="616" y2="396"/>
+  </g>
+  <g fill="#dceef1" stroke="#1f6f7f" stroke-width="3">
+    <rect x="624" y="210" width="126" height="52" rx="10"/>
+    <rect x="624" y="290" width="126" height="52" rx="10"/>
+    <rect x="624" y="370" width="126" height="52" rx="10"/>
+  </g>
+  <text class="tag" x="514" y="246">見る</text>
+  <text class="tag" x="514" y="326">決める</text>
+  <text class="tag" x="514" y="406">確かめる</text>
+  <text class="tag" x="687" y="246">見張り</text>
+  <text class="tag" x="687" y="326">決める人</text>
+  <text class="tag" x="687" y="406">検証</text>
+  <text class="lbl" x="600" y="458" style="fill:#1f6f7f">社内（工場）</text>
+  </g>
+</svg>

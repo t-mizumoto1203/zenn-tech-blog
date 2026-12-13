@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="870" viewBox="0 0 720 870">
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; fill: #1f2937; font-size: 24px; }
+    .h { font-size: 28px; font-weight: 700; fill: #c2662d; text-anchor: middle; }
+    .step { font-size: 24px; font-weight: 700; fill: #ffffff; text-anchor: middle; }
+    .name { font-size: 32px; font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c2662d"/></marker>
+  </defs>
+  <rect width="720" height="870" fill="#ffffff"/>
+  <rect x="20" y="20" width="680" height="830" rx="20" fill="#fffaf5" stroke="#c2662d" stroke-width="3" stroke-dasharray="12 8"/>
+  <text class="h" x="360" y="70">3 つとも、私の Mac の上で動く道具</text>
+
+  <!-- 1 -->
+  <rect x="50" y="100" width="620" height="130" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <rect x="70" y="118" width="100" height="40" rx="20" fill="#c2662d"/>
+  <text class="step" x="120" y="146">最初に</text>
+  <text class="name" x="195" y="150">cmux</text>
+  <text x="74" y="200">・CLI で Claude を使うのに使いやすかった</text>
+
+  <line x1="360" y1="238" x2="360" y2="280" stroke="#c2662d" stroke-width="5" marker-end="url(#a)"/>
+
+  <!-- 2 -->
+  <rect x="50" y="290" width="620" height="202" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <rect x="70" y="308" width="100" height="40" rx="20" fill="#c2662d"/>
+  <text class="step" x="120" y="336">次に</text>
+  <text class="name" x="195" y="340">Claude Desktop</text>
+  <text x="74" y="390">・GUI が育ってきた</text>
+  <text x="74" y="426">・相談を受ける統括役を 1 つ置いて、窓口を</text>
+  <text x="74" y="462">　1 つにすると楽になる、と気づいた</text>
+
+  <line x1="360" y1="500" x2="360" y2="542" stroke="#c2662d" stroke-width="5" marker-end="url(#a)"/>
+
+  <!-- 3 -->
+  <rect x="50" y="552" width="620" height="274" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <rect x="70" y="570" width="100" height="40" rx="20" fill="#c2662d"/>
+  <text class="step" x="120" y="598">いま</text>
+  <text class="name" x="195" y="602">Orca の Bots</text>
+  <text x="74" y="652">・Claude、Codex、Gemini といった</text>
+  <text x="74" y="688">　いろいろな AI を使いやすい</text>
+  <text x="74" y="724">・それまでの使い方も、そのままできた</text>
+  <text x="74" y="760">・Bots という考え方がしっくり来たことも、</text>
+  <text x="74" y="796">　理由だったと思う</text>
+</svg>
