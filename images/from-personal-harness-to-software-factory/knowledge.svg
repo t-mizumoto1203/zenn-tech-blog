@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="760" viewBox="0 0 720 760">
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; fill: #1f2937; font-size: 24px; }
+    .h { font-size: 28px; font-weight: 700; }
+    .bh { font-size: 26px; font-weight: 700; }
+    .c { text-anchor: middle; }
+    .chip { font-size: 24px; font-weight: 600; text-anchor: middle; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f6f7f"/></marker>
+  </defs>
+  <rect width="720" height="760" fill="#ffffff"/>
+  <text class="h" x="40" y="50">頭の中の知識を、配って、測る</text>
+
+  <rect x="20" y="80" width="680" height="100" rx="14" fill="#fffaf5" stroke="#c2662d" stroke-width="3" stroke-dasharray="12 8"/>
+  <text class="bh" x="44" y="120" style="fill:#c2662d">私の頭の中</text>
+  <text x="44" y="160">どのスキルや設定が効くか</text>
+
+  <line x1="120" y1="186" x2="120" y2="232" stroke="#1f6f7f" stroke-width="6" marker-end="url(#a)"/>
+  <text class="bh" x="150" y="218" style="fill:#1f6f7f">配る</text>
+
+  <rect x="20" y="240" width="680" height="100" rx="14" fill="#f4fafb" stroke="#1f6f7f" stroke-width="3"/>
+  <text class="bh" x="44" y="280" style="fill:#1f6f7f">配る場所</text>
+  <text x="44" y="320">版と持ち主を付けて配る</text>
+
+  <line x1="120" y1="346" x2="120" y2="392" stroke="#1f6f7f" stroke-width="6" marker-end="url(#a)"/>
+  <text class="bh" x="150" y="378" style="fill:#1f6f7f">測る</text>
+
+  <rect x="20" y="400" width="680" height="100" rx="14" fill="#f4fafb" stroke="#1f6f7f" stroke-width="3"/>
+  <text class="bh" x="44" y="440" style="fill:#1f6f7f">効いたかを測る方法</text>
+  <text x="44" y="480">使われ方を記録する</text>
+
+  <line x1="360" y1="506" x2="360" y2="540" stroke="#9ca3af" stroke-width="3" stroke-dasharray="6 6"/>
+  <rect x="20" y="545" width="680" height="195" rx="14" fill="#f9fafb" stroke="#9ca3af" stroke-width="2.5"/>
+  <text class="bh" x="44" y="585">試したスキル 3 つ</text>
+  <g fill="#ffffff" stroke="#6b7280" stroke-width="2.5">
+    <rect x="40" y="605" width="200" height="52" rx="26"/>
+    <rect x="260" y="605" width="200" height="52" rx="26"/>
+    <rect x="480" y="605" width="200" height="52" rx="26"/>
+  </g>
+  <text class="chip" x="140" y="640">効いた</text>
+  <text class="chip" x="360" y="640">差が分からない</text>
+  <text class="chip" x="580" y="640">出番がなかった</text>
+  <text x="44" y="710">社内に配るなら、この 3 つを見分ける方法が要る</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="660" viewBox="0 0 720 660">
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; fill: #1f2937; font-size: 24px; }
+    .h { font-size: 28px; font-weight: 700; }
+    .bh { font-size: 24px; font-weight: 700; }
+    .c { text-anchor: middle; }
+  </style>
+  <rect width="720" height="660" fill="#ffffff"/>
+  <text class="h" x="40" y="50">自律の範囲は、検証できる範囲の内側</text>
+
+  <rect x="20" y="80" width="680" height="420" rx="18" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2.5"/>
+  <text class="bh" x="44" y="120" style="fill:#4b5563">灰色の部分：検証できない分（ループに渡さない）</text>
+  <rect x="70" y="140" width="580" height="330" rx="16" fill="#dceef1" stroke="#1f6f7f" stroke-width="3"/>
+  <text class="bh" x="94" y="180" style="fill:#1f6f7f">安く確実に検証できる範囲</text>
+  <rect x="120" y="200" width="480" height="240" rx="14" fill="#1f6f7f"/>
+  <text class="c" x="360" y="312" style="fill:#fff; font-size:30px; font-weight:700">ループに渡す自律</text>
+  <text class="c" x="360" y="352" style="fill:#fff">（検証できる分まで）</text>
+
+  <text x="40" y="550">見張りも、名義の設計も、実行環境も、</text>
+  <text x="40" y="586">正しく働いているかを検証できなければ、</text>
+  <text x="40" y="622">エージェントに任せられる範囲は広がらない</text>
+</svg>

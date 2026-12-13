@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="680" viewBox="0 0 720 680">
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; fill: #1f2937; font-size: 24px; }
+    .h { font-size: 28px; font-weight: 700; }
+    .lane { font-size: 24px; font-weight: 700; fill: #4b5563; }
+    .big { font-size: 30px; font-weight: 700; text-anchor: middle; }
+    .mid { text-anchor: middle; }
+    .muted { fill: #6b7280; }
+    .chip { font-size: 24px; font-weight: 600; text-anchor: middle; }
+  </style>
+  <rect width="720" height="680" fill="#ffffff"/>
+  <text class="h" x="40" y="50">止まってから気づくまで</text>
+
+  <text class="lane" x="40" y="105">手元で起きたこと</text>
+  <line x1="70" y1="165" x2="650" y2="165" stroke="#b4472f" stroke-width="8" stroke-dasharray="18 10"/>
+  <circle cx="70" cy="165" r="13" fill="#b4472f"/>
+  <circle cx="650" cy="165" r="13" fill="#ffffff" stroke="#b4472f" stroke-width="5"/>
+  <text class="big" x="360" y="148" style="fill:#b4472f">3 時間</text>
+  <text x="50" y="210">接続エラーで止まる</text>
+  <text x="670" y="210" style="text-anchor:end">聞かれて気づく</text>
+  <text class="mid muted" x="360" y="248">（その間、誰も気づかない）</text>
+
+  <text class="lane" x="40" y="300">そのあと足した見張り</text>
+  <line x1="70" y1="355" x2="410" y2="355" stroke="#1f6f7f" stroke-width="8"/>
+  <circle cx="70" cy="355" r="13" fill="#1f6f7f"/>
+  <circle cx="420" cy="355" r="15" fill="#ffffff" stroke="#1f6f7f" stroke-width="5"/>
+  <circle cx="420" cy="355" r="6" fill="#1f6f7f"/>
+  <text class="big" x="245" y="338" style="fill:#1f6f7f">+30 分</text>
+  <text x="50" y="400">終わる見込みの時刻</text>
+  <text class="mid" x="420" y="400">見張りが起きる</text>
+  <text x="670" y="440" class="muted" style="text-anchor:end">（線の長さは時間に比例しない）</text>
+
+  <line x1="40" y1="470" x2="680" y2="470" stroke="#e5e7eb" stroke-width="2"/>
+  <text class="h" x="40" y="512" style="font-size:26px">要るもの</text>
+  <g fill="#dceef1" stroke="#1f6f7f" stroke-width="2.5">
+    <rect x="40" y="532" width="310" height="56" rx="10"/><rect x="370" y="532" width="310" height="56" rx="10"/>
+    <rect x="40" y="602" width="310" height="56" rx="10"/><rect x="370" y="602" width="310" height="56" rx="10"/>
+  </g>
+  <text class="chip" x="195" y="569">気づく見張り</text>
+  <text class="chip" x="525" y="569">続きから再開する記録</text>
+  <text class="chip" x="195" y="639">外から止める手段</text>
+  <text class="chip" x="525" y="639">鳴ったら受け取る人</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="730" viewBox="0 0 720 730">
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; fill: #1f2937; font-size: 24px; }
+    .h { font-size: 28px; font-weight: 700; }
+    .c { text-anchor: middle; font-weight: 600; }
+    .bad { fill: #b4472f; font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker>
+  </defs>
+  <rect width="720" height="730" fill="#ffffff"/>
+  <text class="h" x="40" y="50">エージェントの PR と、承認の決まり</text>
+
+  <rect x="40" y="80" width="200" height="60" rx="10" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+  <text class="c" x="140" y="119">エージェント</text>
+  <line x1="246" y1="110" x2="296" y2="110" stroke="#6b7280" stroke-width="4" marker-end="url(#a)"/>
+  <rect x="306" y="80" width="374" height="60" rx="10" fill="#fbe8d9" stroke="#c2662d" stroke-width="2.5"/>
+  <text class="c" x="493" y="119">PR（作者は私の名義）</text>
+
+  <line x1="360" y1="146" x2="360" y2="180" stroke="#6b7280" stroke-width="4" marker-end="url(#a)"/>
+  <rect x="40" y="190" width="640" height="56" rx="10" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
+  <text class="c" x="360" y="227">決まり：承認 1 件必須</text>
+
+  <line x1="360" y1="252" x2="360" y2="286" stroke="#6b7280" stroke-width="4" marker-end="url(#a)"/>
+  <rect x="40" y="296" width="200" height="60" rx="10" fill="#fbe8d9" stroke="#c2662d" stroke-width="2.5"/>
+  <text class="c" x="140" y="335">承認する人：私</text>
+  <g stroke="#b4472f" stroke-width="6" stroke-linecap="round"><line x1="254" y1="308" x2="290" y2="344"/><line x1="290" y1="308" x2="254" y2="344"/></g>
+  <text x="306" y="335">作者は自分の PR を承認できない</text>
+
+  <line x1="360" y1="362" x2="360" y2="396" stroke="#6b7280" stroke-width="4" marker-end="url(#a)"/>
+  <rect x="40" y="406" width="640" height="56" rx="10" fill="#fdecea" stroke="#b4472f" stroke-width="2.5"/>
+  <text class="c bad" x="360" y="443">そこで詰まる</text>
+
+  <rect x="20" y="490" width="680" height="220" rx="16" fill="#f4fafb" stroke="#1f6f7f" stroke-width="3"/>
+  <text class="h" x="40" y="530" style="font-size:26px; fill:#1f6f7f">工場で決めること</text>
+  <text x="44" y="572">・エージェントを誰の名義で動かすか</text>
+  <text x="44" y="610">・承認するのは誰か</text>
+  <text x="44" y="648">・その組み合わせが自己承認にならないか</text>
+  <text x="44" y="690" style="fill:#4b5563">外の事例は、頼んだ人とは別の人が承認する前提</text>
+</svg>

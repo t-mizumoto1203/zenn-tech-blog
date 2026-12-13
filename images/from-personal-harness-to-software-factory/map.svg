@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1066" viewBox="0 0 720 1066">
+  <style>
+    text { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; fill: #1f2937; font-size: 26px; }
+    .h { font-size: 28px; font-weight: 700; }
+    .p { font-size: 26px; font-weight: 700; }
+    .k { font-size: 26px; fill: #1f6f7f; }
+    .n { font-size: 26px; font-weight: 700; fill: #ffffff; text-anchor: middle; }
+  </style>
+  <rect width="720" height="1066" fill="#ffffff"/>
+  <text class="h" x="20" y="44">個人の前提 12 個と、要る仕組みの種類</text>
+  <rect x="20" y="66" width="22" height="22" rx="4" fill="#c2662d"/>
+  <text x="52" y="86" style="fill:#4b5563">本文の節で書いたもの</text>
+  <rect x="20" y="110" width="680" height="70" rx="10" fill="#fffaf5" stroke="#c2662d" stroke-width="2"/>
+  <circle cx="52" cy="145" r="27" fill="#c2662d"/>
+  <text class="n" x="52" y="153">1</text>
+  <text class="p" x="86" y="141">止まっても誰も気づかない</text>
+  <text class="k" x="86" y="170">→ 見張り、再開、止める</text>
+  <rect x="20" y="188" width="680" height="70" rx="10" fill="#fffaf5" stroke="#c2662d" stroke-width="2"/>
+  <circle cx="52" cy="223" r="27" fill="#c2662d"/>
+  <text class="n" x="52" y="231">2</text>
+  <text class="p" x="86" y="219">お金は自分が払って自分が気づく</text>
+  <text class="k" x="86" y="248">→ 費用</text>
+  <rect x="20" y="266" width="680" height="70" rx="10" fill="#fffaf5" stroke="#c2662d" stroke-width="2"/>
+  <circle cx="52" cy="301" r="27" fill="#c2662d"/>
+  <text class="n" x="52" y="309">3</text>
+  <text class="p" x="86" y="297">壊れたら自分が直す</text>
+  <text class="k" x="86" y="326">→ 重複、冪等、障害時</text>
+  <rect x="20" y="344" width="680" height="70" rx="10" fill="#fffaf5" stroke="#c2662d" stroke-width="2"/>
+  <circle cx="52" cy="379" r="27" fill="#c2662d"/>
+  <text class="n" x="52" y="387">4</text>
+  <text class="p" x="86" y="375">誰の名義で動くか</text>
+  <text class="k" x="86" y="404">→ ID、権限、情報の区分</text>
+  <rect x="20" y="422" width="680" height="70" rx="10" fill="#fffaf5" stroke="#c2662d" stroke-width="2"/>
+  <circle cx="52" cy="457" r="27" fill="#c2662d"/>
+  <text class="n" x="52" y="465">5</text>
+  <text class="p" x="86" y="453">自分の Mac でしか動かない</text>
+  <text class="k" x="86" y="482">→ 実行環境、Sandbox、設定と秘密</text>
+  <rect x="20" y="500" width="680" height="70" rx="10" fill="#fffaf5" stroke="#c2662d" stroke-width="2"/>
+  <circle cx="52" cy="535" r="27" fill="#c2662d"/>
+  <text class="n" x="52" y="543">6</text>
+  <text class="p" x="86" y="531">頼む人と決める人が分かれる</text>
+  <text class="k" x="86" y="560">→ 依頼の入口、承認、見える場所</text>
+  <rect x="20" y="578" width="680" height="70" rx="10" fill="#fffaf5" stroke="#c2662d" stroke-width="2"/>
+  <circle cx="52" cy="613" r="27" fill="#c2662d"/>
+  <text class="n" x="52" y="621">7</text>
+  <text class="p" x="86" y="609">知識は自分の頭の中</text>
+  <text class="k" x="86" y="638">→ 文脈、スキルの配布</text>
+  <rect x="20" y="656" width="680" height="70" rx="10" fill="#fffaf5" stroke="#c2662d" stroke-width="2"/>
+  <circle cx="52" cy="691" r="27" fill="#c2662d"/>
+  <text class="n" x="52" y="699">8</text>
+  <text class="p" x="86" y="687">検証できる範囲が、自律の上限になる</text>
+  <text class="k" x="86" y="716">→ 検証、責任</text>
+  <rect x="20" y="734" width="680" height="70" rx="10" fill="#f6f7f8" stroke="#d1d5db" stroke-width="2"/>
+  <circle cx="52" cy="769" r="27" fill="#6b7280"/>
+  <text class="n" x="52" y="777">9</text>
+  <text class="p" x="86" y="765">信じてよい入力しか読まない</text>
+  <text class="k" x="86" y="794">→ プロンプトインジェクション、サプライチェーン</text>
+  <rect x="20" y="812" width="680" height="70" rx="10" fill="#f6f7f8" stroke="#d1d5db" stroke-width="2"/>
+  <circle cx="52" cy="847" r="27" fill="#6b7280"/>
+  <text class="n" x="52" y="854">10</text>
+  <text class="p" x="86" y="843">工場そのものを育てる</text>
+  <text class="k" x="86" y="872">→ 指標、評価、作るか買うか</text>
+  <rect x="20" y="890" width="680" height="70" rx="10" fill="#f6f7f8" stroke="#d1d5db" stroke-width="2"/>
+  <circle cx="52" cy="925" r="27" fill="#6b7280"/>
+  <text class="n" x="52" y="932">11</text>
+  <text class="p" x="86" y="921">一度に 1 つしか動かさない</text>
+  <text class="k" x="86" y="950">→ 並行、競合</text>
+  <rect x="20" y="968" width="680" height="70" rx="10" fill="#f6f7f8" stroke="#d1d5db" stroke-width="2"/>
+  <circle cx="52" cy="1003" r="27" fill="#6b7280"/>
+  <text class="n" x="52" y="1010">12</text>
+  <text class="p" x="86" y="999">使うのは自分 1 人</text>
+  <text class="k" x="86" y="1028">→ 導入、広げ方、役割</text>
+</svg>
