@@ -10,10 +10,9 @@
     <marker id="as" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f6f7f"/></marker>
   </defs>
   <rect width="780" height="576" fill="#f7f4ee"/>
-  <text class="t" x="30" y="64">個人のエージェント環境（ハーネス）から</text>
-  <text class="t" x="30" y="116">組織的な開発体制</text>
-  <text class="t" x="12" y="168">（ソフトウェアファクトリー）へ</text>
-  <text class="t" x="30" y="220">移行する際に直面しそうな課題</text>
+  <text class="t" x="30" y="64">手元のAIエージェントを</text>
+  <text class="t" x="30" y="116">社内へ広げるとき、</text>
+  <text class="t" x="30" y="168">誰が見張り、誰が決め、誰が確かめるのか</text>
 
   <g transform="translate(0,76)">
 
